@@ -1,6 +1,7 @@
 OSX-versus-Linux
 --------------
 * [mounting raw disk image](https://github.com/Xgbn/handbook/wiki/mounting-raw-disk-image)
+* [Xcode tips](https://github.com/Xgbn/handbook/wiki/Xcode-Tips)
 
 Networking
 --------------
@@ -14,3 +15,4 @@ Useful commands
 C++ and C
 --------------
 * [libpcap](https://github.com/Xgbn/handbook/wiki/Libpcap)
+* [cmake](https://github.com/Xgbn/handbook/wiki/Cmake)
