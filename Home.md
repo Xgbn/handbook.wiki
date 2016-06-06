@@ -9,3 +9,8 @@ Networking
 
 Useful commands
 --------------
+* [text searching](https://github.com/Xgbn/handbook/wiki/text-searching)
+
+C++ and C
+--------------
+* [libpcap](https://github.com/Xgbn/handbook/wiki/Libpcap)
