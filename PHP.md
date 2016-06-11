@@ -1,1 +1,1 @@
-[how to create a secure login] http://www.wikihow.com/Create-a-Secure-Login-Script-in-PHP-and-MySQL
+[how to create a secure login](http://www.wikihow.com/Create-a-Secure-Login-Script-in-PHP-and-MySQL)
