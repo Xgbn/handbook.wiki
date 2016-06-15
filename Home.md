@@ -17,7 +17,7 @@ Backend Dev
 Useful commands
 --------------
 * [text searching](https://github.com/Xgbn/handbook/wiki/text-searching)
-
+* [rsync] (https://github.com/Xgbn/handbook/wiki/rsync)
 C++ and C
 --------------
 * [libpcap](https://github.com/Xgbn/handbook/wiki/Libpcap)
