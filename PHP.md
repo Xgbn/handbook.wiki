@@ -1,6 +1,6 @@
 [how to create a secure login](http://www.wikihow.com/Create-a-Secure-Login-Script-in-PHP-and-MySQL)
 
-
+[ajax search](http://www.w3schools.com/php/php_ajax_livesearch.asp)
 Essential to change privileges for cpanel enabled websites
 --------------------- 
 ```
